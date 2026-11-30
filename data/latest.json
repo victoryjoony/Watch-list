@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T07:13:06.800Z",
+  "checkedAt": "2026-11-30T08:01:40.501Z",
   "stocks": {
     "FN": {
       "errors": [
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-11-29T07:13:06.800Z",
+      "checkedAt": "2026-11-30T08:01:40.501Z",
       "quote": {
         "close": 307.59,
         "date": "2026-11-27",
@@ -16,7 +16,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/history/",
-        "fetchedAt": "2026-11-29T07:13:06.800Z",
+        "fetchedAt": "2026-11-30T08:01:40.501Z",
         "status": "ok"
       },
       "financials": {
@@ -36,7 +36,7 @@
         "currency": "USD",
         "status": "ok",
         "ttmRevenue": 5137428000,
-        "fetchedAt": "2026-11-29T07:13:06.800Z",
+        "fetchedAt": "2026-11-30T08:01:40.501Z",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/financials/"
       },
       "afterhours": {
@@ -53,8 +53,8 @@
         },
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
-        "regularEnd": 1795802400,
-        "fetchedAt": "2026-11-29T07:13:06.800Z",
+        "regularEnd": 1796072400,
+        "fetchedAt": "2026-11-30T08:01:40.501Z",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/"
       },
       "filings": {
@@ -135,7 +135,7 @@
       "errors": [
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-11-29T07:13:06.800Z",
+      "checkedAt": "2026-11-30T08:01:40.501Z",
       "quote": {
         "close": 43.42,
         "date": "2026-11-27",
@@ -145,7 +145,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/history/",
-        "fetchedAt": "2026-11-29T07:13:06.800Z",
+        "fetchedAt": "2026-11-30T08:01:40.501Z",
         "status": "ok"
       },
       "financials": {
@@ -165,7 +165,7 @@
         "currency": "USD",
         "status": "ok",
         "ttmRevenue": 1136299000,
-        "fetchedAt": "2026-11-29T07:13:06.800Z",
+        "fetchedAt": "2026-11-30T08:01:40.501Z",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/financials/"
       },
       "afterhours": {
@@ -182,8 +182,8 @@
         },
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
-        "regularEnd": 1795802400,
-        "fetchedAt": "2026-11-29T07:13:06.800Z",
+        "regularEnd": 1796072400,
+        "fetchedAt": "2026-11-30T08:01:40.501Z",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/"
       },
       "filings": {
@@ -229,7 +229,7 @@
       "errors": [
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-11-29T07:13:06.800Z",
+      "checkedAt": "2026-11-30T08:01:40.501Z",
       "quote": {
         "close": 116.57,
         "date": "2026-11-27",
@@ -239,7 +239,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/history/",
-        "fetchedAt": "2026-11-29T07:13:06.800Z",
+        "fetchedAt": "2026-11-30T08:01:40.501Z",
         "status": "ok"
       },
       "financials": {
@@ -259,7 +259,7 @@
         "currency": "USD",
         "status": "ok",
         "ttmRevenue": 3600656000,
-        "fetchedAt": "2026-11-29T07:13:06.800Z",
+        "fetchedAt": "2026-11-30T08:01:40.501Z",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/financials/"
       },
       "afterhours": {
@@ -276,8 +276,8 @@
         },
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
-        "regularEnd": 1795802400,
-        "fetchedAt": "2026-11-29T07:13:06.800Z",
+        "regularEnd": 1796072400,
+        "fetchedAt": "2026-11-30T08:01:40.501Z",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/"
       },
       "filings": {
@@ -2166,6 +2166,61 @@
     {
       "date": "2026-11-29",
       "checkedAt": "2026-11-29T07:13:06.800Z",
+      "status": "partial",
+      "stocks": {
+        "FN": {
+          "date": "2026-11-27",
+          "close": 307.59,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.11948109832055187
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.15306553127016875
+            }
+          ]
+        },
+        "ACMR": {
+          "date": "2026-11-27",
+          "close": 43.42,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.13223739101861698
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.16620451274917558
+            }
+          ]
+        },
+        "BWXT": {
+          "date": "2026-11-27",
+          "close": 116.57,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.1333712914343057
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.16737243017733494
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-30T08:01:40.501Z",
       "status": "partial",
       "stocks": {
         "FN": {

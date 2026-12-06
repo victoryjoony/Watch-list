@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T01:27:59.610Z",
+  "checkedAt": "2026-12-06T07:20:29.260Z",
   "stocks": {
     "FN": {
       "errors": [
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-12-05T01:27:59.610Z",
+      "checkedAt": "2026-12-06T07:20:29.260Z",
       "quote": {
-        "close": 360.91,
-        "date": "2026-12-03",
+        "close": 323.13,
+        "date": "2026-12-04",
         "currency": "USD",
-        "previousClose": 351.5400085449219,
-        "changePct": 2.66541357724015,
+        "previousClose": 360.9100036621094,
+        "changePct": -10.467983263403035,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/history/",
-        "fetchedAt": "2026-12-05T01:27:59.610Z",
+        "fetchedAt": "2026-12-06T07:20:29.260Z",
         "status": "ok"
       },
       "financials": {
@@ -36,7 +36,7 @@
         "currency": "USD",
         "status": "ok",
         "ttmRevenue": 5137428000,
-        "fetchedAt": "2026-12-05T01:27:59.610Z",
+        "fetchedAt": "2026-12-06T07:20:29.260Z",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/financials/"
       },
       "afterhours": {
@@ -54,7 +54,7 @@
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
         "regularEnd": 1796418000,
-        "fetchedAt": "2026-12-05T01:27:59.610Z",
+        "fetchedAt": "2026-12-06T07:20:29.260Z",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/"
       },
       "filings": {
@@ -98,30 +98,30 @@
       },
       "valuation": {
         "status": "current-proxy",
-        "marketCap": 12932597385.730001,
+        "marketCap": 11578815198.39,
         "ttmRevenue": 5137428000,
-        "ps": 2.517329174390376,
+        "ps": 2.2538155665422464,
         "inputPeriod": "2026-09-30",
-        "priceDate": "2026-12-03",
+        "priceDate": "2026-12-04",
         "method": "최근 분기 말 보통주 수 × 종가 / 최근 4개 분기 매출",
         "required": [
           {
             "dilution": 0,
-            "growth": 0.13752103288370887
+            "growth": 0.12501230350467352
           },
           {
             "dilution": 0.03,
-            "growth": 0.17164666387022032
+            "growth": 0.15876267260981392
           }
         ],
         "sensitivity": [
           {
             "margin": 0.07,
-            "growth": 0.20146495395100827
+            "growth": 0.18825306640527284
           },
           {
             "margin": 0.11,
-            "growth": 0.1483694823068833
+            "growth": 0.13574145815079008
           }
         ]
       },
@@ -135,17 +135,17 @@
       "errors": [
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-12-05T01:27:59.610Z",
+      "checkedAt": "2026-12-06T07:20:29.260Z",
       "quote": {
-        "close": 45.95,
-        "date": "2026-12-03",
+        "close": 41.62,
+        "date": "2026-12-04",
         "currency": "USD",
-        "previousClose": 45.13999938964844,
-        "changePct": 1.794420434743671,
+        "previousClose": 45.95000076293945,
+        "changePct": -9.423290009054819,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/history/",
-        "fetchedAt": "2026-12-05T01:27:59.610Z",
+        "fetchedAt": "2026-12-06T07:20:29.260Z",
         "status": "ok"
       },
       "financials": {
@@ -165,7 +165,7 @@
         "currency": "USD",
         "status": "ok",
         "ttmRevenue": 1136299000,
-        "fetchedAt": "2026-12-05T01:27:59.610Z",
+        "fetchedAt": "2026-12-06T07:20:29.260Z",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/financials/"
       },
       "afterhours": {
@@ -183,7 +183,7 @@
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
         "regularEnd": 1796418000,
-        "fetchedAt": "2026-12-05T01:27:59.610Z",
+        "fetchedAt": "2026-12-06T07:20:29.260Z",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/"
       },
       "filings": {
@@ -192,30 +192,30 @@
       "event": null,
       "valuation": {
         "status": "current-proxy",
-        "marketCap": 3210453577.3500004,
+        "marketCap": 2907923349.06,
         "ttmRevenue": 1136299000,
-        "ps": 2.825359854536526,
+        "ps": 2.559118109810886,
         "inputPeriod": "2026-09-30",
-        "priceDate": "2026-12-03",
+        "priceDate": "2026-12-04",
         "method": "최근 분기 말 보통주 수 × 종가 / 최근 4개 분기 매출",
         "required": [
           {
             "dilution": 0,
-            "growth": 0.1386678603912228
+            "growth": 0.12745370628781827
           },
           {
             "dilution": 0.03,
-            "growth": 0.17282789620295969
+            "growth": 0.16127731747645302
           }
         ],
         "sensitivity": [
           {
             "margin": 0.08,
-            "growth": 0.19929297179643046
+            "growth": 0.1874817521522456
           },
           {
             "margin": 0.12,
-            "growth": 0.15163846686571492
+            "growth": 0.14029657193034462
           }
         ]
       },
@@ -229,17 +229,17 @@
       "errors": [
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-12-05T01:27:59.610Z",
+      "checkedAt": "2026-12-06T07:20:29.260Z",
       "quote": {
-        "close": 131.97,
-        "date": "2026-12-03",
+        "close": 131.03,
+        "date": "2026-12-04",
         "currency": "USD",
-        "previousClose": 126.69000244140625,
-        "changePct": 4.167652283169598,
+        "previousClose": 131.97000122070312,
+        "changePct": -0.712284938024832,
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/history/",
-        "fetchedAt": "2026-12-05T01:27:59.610Z",
+        "fetchedAt": "2026-12-06T07:20:29.260Z",
         "status": "ok"
       },
       "financials": {
@@ -259,7 +259,7 @@
         "currency": "USD",
         "status": "ok",
         "ttmRevenue": 3600656000,
-        "fetchedAt": "2026-12-05T01:27:59.610Z",
+        "fetchedAt": "2026-12-06T07:20:29.260Z",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/financials/"
       },
       "afterhours": {
@@ -277,7 +277,7 @@
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
         "regularEnd": 1796418000,
-        "fetchedAt": "2026-12-05T01:27:59.610Z",
+        "fetchedAt": "2026-12-06T07:20:29.260Z",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/"
       },
       "filings": {
@@ -286,30 +286,30 @@
       "event": null,
       "valuation": {
         "status": "current-proxy",
-        "marketCap": 12091716541.89,
+        "marketCap": 12005589289.11,
         "ttmRevenue": 3600656000,
-        "ps": 3.3581982121841127,
+        "ps": 3.3342783340341318,
         "inputPeriod": "2026-09-30",
-        "priceDate": "2026-12-03",
+        "priceDate": "2026-12-04",
         "method": "최근 분기 말 보통주 수 × 종가 / 최근 4개 분기 매출",
         "required": [
           {
             "dilution": 0,
-            "growth": 0.1475220771855572
+            "growth": 0.1467020848647933
           },
           {
             "dilution": 0.03,
-            "growth": 0.1819477395011242
+            "growth": 0.1811031474107372
           }
         ],
         "sensitivity": [
           {
             "margin": 0.09,
-            "growth": 0.2059055445060738
+            "growth": 0.20504383273100535
           },
           {
             "margin": 0.13,
-            "growth": 0.1623668286532245
+            "growth": 0.16153622862176853
           }
         ]
       },
@@ -2488,6 +2488,61 @@
             {
               "dilution": 0.03,
               "growth": 0.1819477395011242
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "checkedAt": "2026-12-06T07:20:29.260Z",
+      "status": "partial",
+      "stocks": {
+        "FN": {
+          "date": "2026-12-04",
+          "close": 323.13,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.12501230350467352
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.15876267260981392
+            }
+          ]
+        },
+        "ACMR": {
+          "date": "2026-12-04",
+          "close": 41.62,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.12745370628781827
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.16127731747645302
+            }
+          ]
+        },
+        "BWXT": {
+          "date": "2026-12-04",
+          "close": 131.03,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.1467020848647933
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.1811031474107372
             }
           ]
         }

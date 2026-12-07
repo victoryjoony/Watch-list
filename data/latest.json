@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T07:20:29.260Z",
+  "checkedAt": "2026-12-07T07:55:08.430Z",
   "stocks": {
     "FN": {
       "errors": [
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-12-06T07:20:29.260Z",
+      "checkedAt": "2026-12-07T07:55:08.430Z",
       "quote": {
         "close": 323.13,
         "date": "2026-12-04",
@@ -16,27 +16,27 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/history/",
-        "fetchedAt": "2026-12-06T07:20:29.260Z",
+        "fetchedAt": "2026-12-07T07:55:08.430Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 1474459000,
-        "quarterEPS": 2.86,
+        "quarterEPS": null,
         "revenueYoY": 0.5074294979798144,
         "operatingMargin": 0.09973420759749847,
         "marginChangePP": 0.3434950240588125,
         "operatingCashFlow": 21287000,
         "capex": 158937000,
         "fcfProxy": -137650000,
-        "ttmEPS": 13.25,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "shares": 35833303,
         "source": "Yahoo Finance 공개 재무 시계열",
         "currency": "USD",
         "status": "ok",
         "ttmRevenue": 5137428000,
-        "fetchedAt": "2026-12-06T07:20:29.260Z",
+        "fetchedAt": "2026-12-07T07:55:08.430Z",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/financials/"
       },
       "afterhours": {
@@ -53,8 +53,8 @@
         },
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
-        "regularEnd": 1796418000,
-        "fetchedAt": "2026-12-06T07:20:29.260Z",
+        "regularEnd": 1796677200,
+        "fetchedAt": "2026-12-07T07:55:08.430Z",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/"
       },
       "filings": {
@@ -135,7 +135,7 @@
       "errors": [
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-12-06T07:20:29.260Z",
+      "checkedAt": "2026-12-07T07:55:08.430Z",
       "quote": {
         "close": 41.62,
         "date": "2026-12-04",
@@ -145,27 +145,27 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/history/",
-        "fetchedAt": "2026-12-06T07:20:29.260Z",
+        "fetchedAt": "2026-12-07T07:55:08.430Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 367687000,
-        "quarterEPS": 0.02,
+        "quarterEPS": null,
         "revenueYoY": 0.36605364838757626,
         "operatingMargin": 0.15101703350947954,
         "marginChangePP": 4.35605020783605,
         "operatingCashFlow": -70443000,
         "capex": 26110000,
         "fcfProxy": -96553000,
-        "ttmEPS": 1.6,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "shares": 69868413,
         "source": "Yahoo Finance 공개 재무 시계열",
         "currency": "USD",
         "status": "ok",
         "ttmRevenue": 1136299000,
-        "fetchedAt": "2026-12-06T07:20:29.260Z",
+        "fetchedAt": "2026-12-07T07:55:08.430Z",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/financials/"
       },
       "afterhours": {
@@ -182,8 +182,8 @@
         },
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
-        "regularEnd": 1796418000,
-        "fetchedAt": "2026-12-06T07:20:29.260Z",
+        "regularEnd": 1796677200,
+        "fetchedAt": "2026-12-07T07:55:08.430Z",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/"
       },
       "filings": {
@@ -229,7 +229,7 @@
       "errors": [
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-12-06T07:20:29.260Z",
+      "checkedAt": "2026-12-07T07:55:08.430Z",
       "quote": {
         "close": 131.03,
         "date": "2026-12-04",
@@ -239,27 +239,27 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/history/",
-        "fetchedAt": "2026-12-06T07:20:29.260Z",
+        "fetchedAt": "2026-12-07T07:55:08.430Z",
         "status": "ok"
       },
       "financials": {
         "period": "2026-09-30",
         "revenue": 952972000,
-        "quarterEPS": 1.11,
+        "quarterEPS": null,
         "revenueYoY": 0.10006625987260565,
         "operatingMargin": 0.11132960884475095,
         "marginChangePP": 0.49744328405213895,
         "operatingCashFlow": 202715000,
         "capex": 52263000,
         "fcfProxy": 150452000,
-        "ttmEPS": 4.07,
-        "epsMethod": "공급자 TTM 희석 EPS",
+        "ttmEPS": null,
+        "epsMethod": null,
         "shares": 91624737,
         "source": "Yahoo Finance 공개 재무 시계열",
         "currency": "USD",
         "status": "ok",
         "ttmRevenue": 3600656000,
-        "fetchedAt": "2026-12-06T07:20:29.260Z",
+        "fetchedAt": "2026-12-07T07:55:08.430Z",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/financials/"
       },
       "afterhours": {
@@ -276,8 +276,8 @@
         },
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
-        "regularEnd": 1796418000,
-        "fetchedAt": "2026-12-06T07:20:29.260Z",
+        "regularEnd": 1796677200,
+        "fetchedAt": "2026-12-07T07:55:08.430Z",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/"
       },
       "filings": {
@@ -2496,6 +2496,61 @@
     {
       "date": "2026-12-06",
       "checkedAt": "2026-12-06T07:20:29.260Z",
+      "status": "partial",
+      "stocks": {
+        "FN": {
+          "date": "2026-12-04",
+          "close": 323.13,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.12501230350467352
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.15876267260981392
+            }
+          ]
+        },
+        "ACMR": {
+          "date": "2026-12-04",
+          "close": 41.62,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.12745370628781827
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.16127731747645302
+            }
+          ]
+        },
+        "BWXT": {
+          "date": "2026-12-04",
+          "close": 131.03,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.1467020848647933
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.1811031474107372
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "checkedAt": "2026-12-07T07:55:08.430Z",
       "status": "partial",
       "stocks": {
         "FN": {

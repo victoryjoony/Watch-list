@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T19:27:48.857Z",
+  "checkedAt": "2026-12-16T11:41:37.382Z",
   "stocks": {
     "FN": {
       "errors": [
         "financials: 최근 분기 매출 없음",
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-12-15T19:27:48.857Z",
+      "checkedAt": "2026-12-16T11:41:37.382Z",
       "quote": {
         "close": 315.9,
         "date": "2026-12-14",
@@ -17,7 +17,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/history/",
-        "fetchedAt": "2026-12-15T19:27:48.857Z",
+        "fetchedAt": "2026-12-16T11:41:37.382Z",
         "status": "ok"
       },
       "financials": {
@@ -43,19 +43,19 @@
       "afterhours": {
         "status": "ok",
         "first": {
-          "time": "2026-12-14T21:00:00.000Z",
-          "date": "2026-12-14",
-          "price": 315.9
+          "time": "2026-12-15T21:00:00.000Z",
+          "date": "2026-12-15",
+          "price": 326.59
         },
         "last": {
-          "time": "2026-12-15T00:11:00.000Z",
-          "date": "2026-12-14",
-          "price": 315.55
+          "time": "2026-12-16T00:51:00.000Z",
+          "date": "2026-12-15",
+          "price": 322
         },
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
-        "regularEnd": 1797368400,
-        "fetchedAt": "2026-12-15T19:27:48.857Z",
+        "regularEnd": 1797454800,
+        "fetchedAt": "2026-12-16T11:41:37.382Z",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/"
       },
       "filings": {
@@ -135,7 +135,7 @@
         "financials: 최근 분기 매출 없음",
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-12-15T19:27:48.857Z",
+      "checkedAt": "2026-12-16T11:41:37.382Z",
       "quote": {
         "close": 36.35,
         "date": "2026-12-14",
@@ -145,7 +145,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/history/",
-        "fetchedAt": "2026-12-15T19:27:48.857Z",
+        "fetchedAt": "2026-12-16T11:41:37.382Z",
         "status": "ok"
       },
       "financials": {
@@ -171,19 +171,19 @@
       "afterhours": {
         "status": "ok",
         "first": {
-          "time": "2026-12-14T21:00:00.000Z",
-          "date": "2026-12-14",
-          "price": 36.35
+          "time": "2026-12-15T21:00:00.000Z",
+          "date": "2026-12-15",
+          "price": 36.1
         },
         "last": {
-          "time": "2026-12-14T22:46:00.000Z",
-          "date": "2026-12-14",
-          "price": 36.68
+          "time": "2026-12-15T23:57:00.000Z",
+          "date": "2026-12-15",
+          "price": 35.8101
         },
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
-        "regularEnd": 1797368400,
-        "fetchedAt": "2026-12-15T19:27:48.857Z",
+        "regularEnd": 1797454800,
+        "fetchedAt": "2026-12-16T11:41:37.382Z",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/"
       },
       "filings": {
@@ -228,7 +228,7 @@
         "financials: 최근 분기 매출 없음",
         "filings: HTTP 403"
       ],
-      "checkedAt": "2026-12-15T19:27:48.857Z",
+      "checkedAt": "2026-12-16T11:41:37.382Z",
       "quote": {
         "close": 127.99,
         "date": "2026-12-14",
@@ -238,7 +238,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/history/",
-        "fetchedAt": "2026-12-15T19:27:48.857Z",
+        "fetchedAt": "2026-12-16T11:41:37.382Z",
         "status": "ok"
       },
       "financials": {
@@ -264,19 +264,19 @@
       "afterhours": {
         "status": "ok",
         "first": {
-          "time": "2026-12-14T21:00:00.000Z",
-          "date": "2026-12-14",
-          "price": 127.99
+          "time": "2026-12-15T21:00:00.000Z",
+          "date": "2026-12-15",
+          "price": 126.27
         },
         "last": {
-          "time": "2026-12-14T22:34:00.000Z",
-          "date": "2026-12-14",
-          "price": 127.99
+          "time": "2026-12-16T00:00:00.000Z",
+          "date": "2026-12-15",
+          "price": 124.16
         },
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
-        "regularEnd": 1797368400,
-        "fetchedAt": "2026-12-15T19:27:48.857Z",
+        "regularEnd": 1797454800,
+        "fetchedAt": "2026-12-16T11:41:37.382Z",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/"
       },
       "filings": {
@@ -2992,6 +2992,61 @@
     {
       "date": "2026-12-15",
       "checkedAt": "2026-12-15T19:27:48.857Z",
+      "status": "partial",
+      "stocks": {
+        "FN": {
+          "date": "2026-12-14",
+          "close": 315.9,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.13398119404779307
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.16800062986922715
+            }
+          ]
+        },
+        "ACMR": {
+          "date": "2026-12-14",
+          "close": 36.35,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.12202502198503073
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.15568577264458172
+            }
+          ]
+        },
+        "BWXT": {
+          "date": "2026-12-14",
+          "close": 127.99,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.14676687883686368
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.18116988520196964
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "checkedAt": "2026-12-16T11:41:37.382Z",
       "status": "partial",
       "stocks": {
         "FN": {

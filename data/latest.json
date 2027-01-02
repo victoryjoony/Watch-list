@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T06:39:18.280Z",
+  "checkedAt": "2027-01-02T05:56:06.046Z",
   "stocks": {
     "FN": {
       "errors": [
         "financials: 최근 분기 매출 없음",
         "filings: HTTP 403"
       ],
-      "checkedAt": "2027-01-01T06:39:18.280Z",
+      "checkedAt": "2027-01-02T05:56:06.046Z",
       "quote": {
         "close": 330.72,
         "date": "2026-12-31",
@@ -17,7 +17,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/history/",
-        "fetchedAt": "2027-01-01T06:39:18.280Z",
+        "fetchedAt": "2027-01-02T05:56:06.046Z",
         "status": "ok"
       },
       "financials": {
@@ -55,7 +55,7 @@
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
         "regularEnd": 1798750800,
-        "fetchedAt": "2027-01-01T06:39:18.280Z",
+        "fetchedAt": "2027-01-02T05:56:06.046Z",
         "sourceUrl": "https://finance.yahoo.com/quote/FN/"
       },
       "filings": {
@@ -135,7 +135,7 @@
         "financials: 최근 분기 매출 없음",
         "filings: HTTP 403"
       ],
-      "checkedAt": "2027-01-01T06:39:18.280Z",
+      "checkedAt": "2027-01-02T05:56:06.046Z",
       "quote": {
         "close": 34.88,
         "date": "2026-12-31",
@@ -145,7 +145,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/history/",
-        "fetchedAt": "2027-01-01T06:39:18.280Z",
+        "fetchedAt": "2027-01-02T05:56:06.046Z",
         "status": "ok"
       },
       "financials": {
@@ -183,7 +183,7 @@
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
         "regularEnd": 1798750800,
-        "fetchedAt": "2027-01-01T06:39:18.280Z",
+        "fetchedAt": "2027-01-02T05:56:06.046Z",
         "sourceUrl": "https://finance.yahoo.com/quote/ACMR/"
       },
       "filings": {
@@ -228,7 +228,7 @@
         "financials: 최근 분기 매출 없음",
         "filings: HTTP 403"
       ],
-      "checkedAt": "2027-01-01T06:39:18.280Z",
+      "checkedAt": "2027-01-02T05:56:06.046Z",
       "quote": {
         "close": 137.6,
         "date": "2026-12-31",
@@ -238,7 +238,7 @@
         "splitFactor": 1,
         "source": "Yahoo Finance 공개 일별 시세",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/history/",
-        "fetchedAt": "2027-01-01T06:39:18.280Z",
+        "fetchedAt": "2027-01-02T05:56:06.046Z",
         "status": "ok"
       },
       "financials": {
@@ -276,7 +276,7 @@
         "completed": true,
         "note": "장외 1분봉 종가 표본. 첫 체결가·실적 공개 순간 가격을 뜻하지 않으며, 거래소 전체 체결을 포괄하지 않음.",
         "regularEnd": 1798750800,
-        "fetchedAt": "2027-01-01T06:39:18.280Z",
+        "fetchedAt": "2027-01-02T05:56:06.046Z",
         "sourceUrl": "https://finance.yahoo.com/quote/BWXT/"
       },
       "filings": {
@@ -3927,6 +3927,61 @@
     {
       "date": "2027-01-01",
       "checkedAt": "2027-01-01T06:39:18.280Z",
+      "status": "partial",
+      "stocks": {
+        "FN": {
+          "date": "2026-12-31",
+          "close": 330.72,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.13919202400218245
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.17336778472224812
+            }
+          ]
+        },
+        "ACMR": {
+          "date": "2026-12-31",
+          "close": 34.88,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.11740278182605146
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.15092486528083326
+            }
+          ]
+        },
+        "BWXT": {
+          "date": "2026-12-31",
+          "close": 137.6,
+          "priceStatus": "ok",
+          "financialPeriod": "2026-09-30",
+          "required": [
+            {
+              "dilution": 0,
+              "growth": 0.15509945927894875
+            },
+            {
+              "dilution": 0.03,
+              "growth": 0.18975244305731742
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "checkedAt": "2027-01-02T05:56:06.046Z",
       "status": "partial",
       "stocks": {
         "FN": {
